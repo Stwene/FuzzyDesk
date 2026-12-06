@@ -92,7 +92,7 @@ if page=='Overview':
     st.write('Assess incidents using severity, service criticality, affected users and urgency. The model recommends a priority; the technician remains responsible for the final decision.')
     a,b,c=st.columns(3); a.metric('Final fuzzy model','V3'); b.metric('Evaluation incidents',41); c.metric('Priority categories',4)
     st.success('Extended V3 is the final operational model. Baseline and Extended V1 are retained only for comparative evaluation.')
-        st.subheader('Understanding the input parameters')
+    st.subheader('Understanding the input parameters')
     st.write('The following parameters are used to assess an IT incident. Review their meanings before assigning values.')
 
     st.markdown('''
