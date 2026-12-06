@@ -7,6 +7,39 @@ import model as m
 import re
 
 st.set_page_config(page_title='FuzzyDesk', page_icon='🛠️', layout='wide')
+
+st.markdown("""
+<style>
+    [data-testid="stToolbar"] {
+        display: none !important;
+    }
+
+    #MainMenu {
+        visibility: hidden;
+    }
+
+    footer {
+        visibility: hidden;
+    }
+
+    [data-testid="stDecoration"] {
+        display: none !important;
+    }
+
+    [data-testid="stStatusWidget"] {
+        display: none !important;
+    }
+
+    .viewerBadge_container__r5tak {
+        display: none !important;
+    }
+
+    .stAppDeployButton {
+        display: none !important;
+    }
+</style>
+""", unsafe_allow_html=True)
+
 st.title('FuzzyDesk')
 st.caption('Human-Centred Fuzzy Decision Support for IT Incident Prioritization')
 @st.cache_data
